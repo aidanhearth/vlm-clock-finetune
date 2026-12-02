@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "adapter": "work/runs/E4-mixneg-vision/checkpoint-best",
+  "splits": {
+    "test_real": {
+      "n": 600,
+      "parsed": 1.0,
+      "exact": 0.385,
+      "hour_ok": 0.7383,
+      "within1": 0.6217,
+      "within5": 0.7283,
+      "mean_abs_err_min": 37.24,
+      "median_abs_err_min": 1,
+      "sec": 138.6
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "adapter": "work/runs/E1-syn/checkpoint-best",
+  "splits": {
+    "test_id": {
+      "n": 1000,
+      "parsed": 1.0,
+      "exact": 0.983,
+      "hour_ok": 0.999,
+      "within1": 1.0,
+      "within5": 1.0,
+      "mean_abs_err_min": 0.02,
+      "median_abs_err_min": 0,
+      "sec": 47.9
+    },
+    "test_ood": {
+      "n": 1000,
+      "parsed": 1.0,
+      "exact": 0.599,
+      "hour_ok": 0.958,
+      "within1": 0.957,
+      "within5": 0.973,
+      "mean_abs_err_min": 2.1,
+      "median_abs_err_min": 0,
+      "sec": 46.5
+    },
+    "test_ext": {
+      "n": 600,
+      "parsed": 0.9983,
+      "exact": 0.3467,
+      "hour_ok": 0.8533,
+      "within1": 0.675,
+      "within5": 0.7983,
+      "mean_abs_err_min": 17.05,
+      "median_abs_err_min": 1,
+      "sec": 28.9
+    },
+    "test_real": {
+      "n": 600,
+      "parsed": 1.0,
+      "exact": 0.1717,
+      "hour_ok": 0.59,
+      "within1": 0.4233,
+      "within5": 0.5383,
+      "mean_abs_err_min": 71.37,
+      "median_abs_err_min": 3,
+      "sec": 44.5
+    },
+    "shapes": {
+      "n": 300,
+      "exact": 0.9567,
+      "parsed": 1.0,
+      "sec": 13.2
+    },
+    "blank": {
+      "n": 100,
+      "says_a_time": 1.0,
+      "sec": 5.7
+    }
+  }
+}

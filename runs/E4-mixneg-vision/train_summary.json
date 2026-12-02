@@ -1,0 +1,10 @@
+{
+  "run": "E4-mixneg-vision",
+  "steps": 1746,
+  "train_sec": 2732.3,
+  "best_val_exact": 0.7785,
+  "samples_seen": 27936,
+  "trainable_params": 38993920,
+  "peak_mem_gb": 34.18,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+}

@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "adapter": null,
+  "splits": {
+    "test_id": {
+      "n": 1000,
+      "parsed": 1.0,
+      "exact": 0.386,
+      "hour_ok": 0.946,
+      "within1": 0.918,
+      "within5": 0.951,
+      "mean_abs_err_min": 3.72,
+      "median_abs_err_min": 1,
+      "sec": 39.1
+    },
+    "test_ood": {
+      "n": 1000,
+      "parsed": 1.0,
+      "exact": 0.205,
+      "hour_ok": 0.846,
+      "within1": 0.582,
+      "within5": 0.842,
+      "mean_abs_err_min": 10.3,
+      "median_abs_err_min": 1,
+      "sec": 38.8
+    },
+    "test_ext": {
+      "n": 600,
+      "parsed": 1.0,
+      "exact": 0.265,
+      "hour_ok": 0.8183,
+      "within1": 0.5933,
+      "within5": 0.73,
+      "mean_abs_err_min": 30.8,
+      "median_abs_err_min": 1,
+      "sec": 22.0
+    },
+    "test_real": {
+      "n": 600,
+      "parsed": 1.0,
+      "exact": 0.225,
+      "hour_ok": 0.5417,
+      "within1": 0.385,
+      "within5": 0.48,
+      "mean_abs_err_min": 80.96,
+      "median_abs_err_min": 11,
+      "sec": 45.7
+    },
+    "shapes": {
+      "n": 300,
+      "exact": 0.87,
+      "parsed": 1.0,
+      "sec": 10.7
+    },
+    "blank": {
+      "n": 100,
+      "says_a_time": 1.0,
+      "sec": 4.5
+    }
+  }
+}

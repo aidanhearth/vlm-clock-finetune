@@ -1,0 +1,10 @@
+{
+  "run": "E1-syn",
+  "steps": 1250,
+  "train_sec": 2113.4,
+  "best_val_exact": 0.97,
+  "samples_seen": 20000,
+  "trainable_params": 32464896,
+  "peak_mem_gb": 22.1,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+}

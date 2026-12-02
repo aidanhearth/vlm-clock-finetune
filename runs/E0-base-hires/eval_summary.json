@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "adapter": null,
+  "splits": {
+    "test_real": {
+      "n": 600,
+      "parsed": 1.0,
+      "exact": 0.23,
+      "hour_ok": 0.5767,
+      "within1": 0.4183,
+      "within5": 0.5217,
+      "mean_abs_err_min": 75.33,
+      "median_abs_err_min": 3,
+      "sec": 83.8
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "run": "E4-seed1",
+  "steps": 1746,
+  "train_sec": 5497.4,
+  "best_val_exact": 0.7508,
+  "samples_seen": 27936,
+  "trainable_params": 38993920,
+  "peak_mem_gb": 34.17,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition"
+}
